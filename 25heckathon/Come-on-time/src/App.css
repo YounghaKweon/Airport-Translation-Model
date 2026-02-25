@@ -1,0 +1,324 @@
+/* App.css */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 120%;
+  max-width: 1200px;
+  background-color: #6a4df7;
+  padding: 20px;
+  border-radius: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h2, h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+h3 {
+  font-size: 20px;
+  text-align: center;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  font-size: 18px;
+  padding: 10px;
+  margin: 10px 0;
+  background-color: #5346d9;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+li:hover {
+  background-color: #4a40b9;
+}
+
+.file-input {
+  margin-top: 20px;
+  background-color: #5346d9;
+  border: none;
+  padding: 10px;
+  color: white;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.file-input:hover {
+  background-color: #4a40b9;
+}
+
+.airline-selection-container {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  background-color: #6a4df7;
+  padding: 20px;
+  border-radius: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* New split layout styles */
+.split-layout-container {
+  position: relative;
+  width: 100%;
+  background-color: #6a4df7;
+  padding: 20px;
+  padding-top: 60px;
+  border-radius: 20px;
+  color: white;
+}
+
+.split-layout {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.flight-selection-panel {
+  flex: 0 0 300px;
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.passenger-data-panel {
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 15px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.passenger-list {
+  width: 100%;
+}
+
+.flight-info-header {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+input[type="file"] {
+  display: block;
+  margin-top: 20px;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  background-color: #5346d9;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.back-button:hover {
+  background-color: #4338ca;
+}
+
+.airline-search-bar {
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  width: 80%;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.airline-selection-container {
+  width: 100%;
+  max-height: 400px;
+  overflow-y: scroll;
+  padding-right: 10px;
+}
+
+.airline-selection-container h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.no-passengers-message {
+  background-color: white;
+  color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* Table styles */
+.passenger-list table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.passenger-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: white;
+  color: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  table-layout: fixed;
+  margin-top: 10px;
+}
+
+.passenger-table th,
+.passenger-table td {
+  padding: 12px 8px;
+  border: none;
+  text-align: left;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.passenger-table th {
+  background-color: #f0f2f5;
+  font-weight: bold;
+  color: #555;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.passenger-table tr:nth-child(even) {
+  background-color: #f9fafc;
+}
+
+.passenger-table tr:hover {
+  background-color: #f0f4ff;
+}
+
+.passenger-table th:nth-child(1),
+.passenger-table td:nth-child(1) {
+  width: 18%;
+}
+
+.passenger-table th:nth-child(2),
+.passenger-table td:nth-child(2) {
+  width: 14%;
+}
+
+.passenger-table th:nth-child(3),
+.passenger-table td:nth-child(3) {
+  width: 12%;
+}
+
+.passenger-table th:nth-child(4),
+.passenger-table td:nth-child(4) {
+  width: 10%;
+  text-align: center;
+}
+
+.passenger-table th:nth-child(5),
+.passenger-table td:nth-child(5) {
+  width: 12%;
+  text-align: center;
+}
+
+.passenger-table th:nth-child(6),
+.passenger-table td:nth-child(6),
+.passenger-table th:nth-child(7),
+.passenger-table td:nth-child(7) {
+  width: 12%;
+  text-align: center;
+}
+
+.status-on {
+  color: #10b981;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.status-off {
+  color: #ef4444;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.announce-btn {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.announce-btn:hover {
+  background-color: #059669;
+}
+
+.cancel-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.cancel-btn:hover {
+  background-color: #dc2626;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .split-layout {
+    flex-direction: column;
+  }
+  
+  .flight-selection-panel {
+    flex: none;
+    width: 100%;
+  }
+  
+  .passenger-data-panel {
+    margin-top: 20px;
+  }
+  
+  .app-container {
+    max-width: 95%;
+    padding: 10px;
+  }
+}
