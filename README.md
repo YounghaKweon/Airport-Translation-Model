@@ -1,2 +1,2 @@
 # Airport-Translation-Model
-Calvin University Heckathon 2025
+Calvin University Hackathon 2025
